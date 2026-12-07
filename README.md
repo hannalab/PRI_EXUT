@@ -13,7 +13,7 @@ R 4.3.1, Seurat v5, and the packages: Matrix, dplyr, tidyr, purrr, stringr, ggpl
 
 ## Data
 
-Raw data: GEO accession GSE349365.
+Raw data: GEO accession GSE356319.
 External datasets: Bedzhov (Chen et al., https://doi.org/10.1016/j.stem.2024.06.015) and Pei (Cao et al., https://doi.org/10.1038/s41556-026-01971-3).
 
 Edit the `<path>` placeholders and `WORKING_DIR` at the top of each script before running. Processed objects are read from / written to `data/`.
@@ -55,6 +55,8 @@ cellranger aggr --id <out_dir_name> --csv <sample_list>.csv --normalize=mapped
 | `E85_scatterplot_clean.R` | Per-cluster scatter plots and Pearson R of mean gene expression between PRI_ExUt and control at E8.5 (ED Fig. 10). |
 | `E95_scatterplot_clean.R` | Per-cluster scatter plots and Pearson R of mean gene expression between PRI_ExUt and InUt at E9.5 (ED Fig. 10). |
 | `Neuromesodermal_lineage_clean.R` | Subsets the combined all-time-point dataset and plot UMAP of Neuro-mesodermal cells only. (ED Fig. 13d-e) | 
+| `Ectoderm_lineage_clean.R` | Subsets the combined all-time-point dataset and plot UMAPs and barplot of Ectodermal/trophoblast cells only. (ED Fig. 13b,f,g) | 
+
 
 **Helper files**
 
